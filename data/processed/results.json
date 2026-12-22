@@ -1,0 +1,141 @@
+{
+  "years": [
+    2019,
+    2025
+  ],
+  "sql_matches_python": true,
+  "max_gap_pp": 0.3203999999999976,
+  "gap_within_tolerance": true,
+  "rank_disagreement_years": [
+    2023,
+    2024
+  ],
+  "contribution": [
+    {
+      "year": 2020,
+      "category": "food_bev_tobacco",
+      "weight_pct": 45.5,
+      "inflation_pp": 5.0,
+      "contribution_pp": 2.275
+    },
+    {
+      "year": 2020,
+      "category": "non_food",
+      "weight_pct": 22.7,
+      "inflation_pp": 1.2999999999999972,
+      "contribution_pp": 0.29509999999999936
+    },
+    {
+      "year": 2020,
+      "category": "services",
+      "weight_pct": 27.2,
+      "inflation_pp": 1.0,
+      "contribution_pp": 0.272
+    },
+    {
+      "year": 2021,
+      "category": "food_bev_tobacco",
+      "weight_pct": 45.6,
+      "inflation_pp": 8.099999999999994,
+      "contribution_pp": 3.6935999999999973
+    },
+    {
+      "year": 2021,
+      "category": "non_food",
+      "weight_pct": 22.1,
+      "inflation_pp": 5.099999999999994,
+      "contribution_pp": 1.1270999999999989
+    },
+    {
+      "year": 2021,
+      "category": "services",
+      "weight_pct": 27.2,
+      "inflation_pp": 5.799999999999997,
+      "contribution_pp": 1.577599999999999
+    },
+    {
+      "year": 2022,
+      "category": "food_bev_tobacco",
+      "weight_pct": 45.8,
+      "inflation_pp": 19.5,
+      "contribution_pp": 8.931
+    },
+    {
+      "year": 2022,
+      "category": "non_food",
+      "weight_pct": 21.6,
+      "inflation_pp": 8.599999999999994,
+      "contribution_pp": 1.8575999999999988
+    },
+    {
+      "year": 2022,
+      "category": "services",
+      "weight_pct": 27.5,
+      "inflation_pp": 10.400000000000006,
+      "contribution_pp": 2.8600000000000017
+    },
+    {
+      "year": 2023,
+      "category": "food_bev_tobacco",
+      "weight_pct": 46.2,
+      "inflation_pp": 9.599999999999994,
+      "contribution_pp": 4.435199999999997
+    },
+    {
+      "year": 2023,
+      "category": "non_food",
+      "weight_pct": 21.4,
+      "inflation_pp": 8.400000000000006,
+      "contribution_pp": 1.797600000000001
+    },
+    {
+      "year": 2023,
+      "category": "services",
+      "weight_pct": 27.4,
+      "inflation_pp": 8.200000000000003,
+      "contribution_pp": 2.246800000000001
+    },
+    {
+      "year": 2024,
+      "category": "food_bev_tobacco",
+      "weight_pct": 45.4,
+      "inflation_pp": 1.2999999999999972,
+      "contribution_pp": 0.5901999999999987
+    },
+    {
+      "year": 2024,
+      "category": "non_food",
+      "weight_pct": 21.3,
+      "inflation_pp": 1.5999999999999943,
+      "contribution_pp": 0.34079999999999877
+    },
+    {
+      "year": 2024,
+      "category": "services",
+      "weight_pct": 28.0,
+      "inflation_pp": 4.0,
+      "contribution_pp": 1.12
+    },
+    {
+      "year": 2025,
+      "category": "food_bev_tobacco",
+      "weight_pct": 44.9,
+      "inflation_pp": 6.799999999999997,
+      "contribution_pp": 3.0531999999999986
+    },
+    {
+      "year": 2025,
+      "category": "non_food",
+      "weight_pct": 20.9,
+      "inflation_pp": 2.5,
+      "contribution_pp": 0.5225
+    },
+    {
+      "year": 2025,
+      "category": "services",
+      "weight_pct": 28.8,
+      "inflation_pp": 6.5,
+      "contribution_pp": 1.872
+    }
+  ]
+}
